@@ -23,7 +23,7 @@ Il sistema coordina una **Lavagna centrale** (Server in ascolto sulla porta TCP 
 ## 🗂️ Struttura della Repository
 
 ```text
-distributed-kanban-c/
+kanban-ri/
 ├── codice/                                     # Sorgenti C e build system
 │   ├── data/
 │   │   └── initial_cards.txt                   # Dataset iniziale delle card nella colonna "To Do"
